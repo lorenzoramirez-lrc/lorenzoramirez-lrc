@@ -7,7 +7,7 @@ Interested in the design and implementation of reliable, concurrent and distribu
 ## Interests
 - Distributed Systems
 - Systems Programming
-- Competitive Programming
+- Competitive Programming (ICPC 2026 - 10th place Colombia)
 
 ## Currently Exploring
 - Concurrency and synchronization
@@ -25,11 +25,11 @@ Git/GitHub • Linux • Docker • Kubernetes
 
 ### Networking & Data
 
-gRPC • ZeroMQ • PostgreSQL
+gRPC • PostgreSQL • ZeroMQ 
 
 ---
 
-**Contact:** lorenzoramirez.lrc@gmail.com
+[LinkedIn](https://www.linkedin.com/in/lorenzo-ramirez-calderon-325b1a3a0/) • [ICPC](https://icpc.global/ICPCID/ZEMEWEWIP8PI) • [Email](mailto:lorenzoramirez.lrc@gmail.com)
 
 <!--
 **lorenzoramirez-lrc/lorenzoramirez-lrc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
