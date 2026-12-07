@@ -1,21 +1,31 @@
-# Lorenzo Ramirez Calderon 
+# Lorenzo Ramírez Calderón 
 
-Systems Engineering Student at Pontifica Universidad Javeriana, Bogotá.
+Systems Engineering student at Pontificia Universidad Javeriana, Bogotá, Colombia.
+
+Interested in the design and implementation of reliable, concurrent and distributed systems.
 
 ## Interests
-- Systems Design and Development
-- Backend Engineering
-- C++
+- Distributed Systems
+- Systems Programming
 - Competitive Programming
 
-## Currently Learning
-- Modern C++
-- Distributed Systems
-
+## Currently Exploring
+- Concurrency and synchronization
+- Distributed coordination
+- Modern C++ and Go
 
 ## Technologies
 
-C++ • Git/GitHub • Linux
+### Languages
+C++ • Go • Bash
+
+### Infrastructure & Tooling
+
+Git/GitHub • Linux • Docker • Kubernetes
+
+### Networking & Data
+
+gRPC • ZeroMQ • PostgreSQL
 
 ---
 
